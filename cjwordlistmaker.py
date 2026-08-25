@@ -171,8 +171,8 @@ def generate(info, mode, max_qty=200000):
     for a in all_n1:
         for b in all_n2:
             if not a or not b or a == b: continue
-            out.add(a + b)           # AbhayShivani
-            out.add(b + a)           # ShivaniAbhay
+            out.add(a + b)           # Name1Name2
+            out.add(b + a)           # Name2Name1
             out.add(a + '_' + b)
             out.add(b + '_' + a)
             out.add(a + '.' + b)
@@ -207,7 +207,7 @@ def generate(info, mode, max_qty=200000):
                 # With love in middle
                 for love in LOVE[:25]:
                     out.add(a + love + b + a2 + b2)
-                    out.add(b + love + a + a2 + b2)   # ShivaniLoveAbhay4228
+                    out.add(b + love + a + a2 + b2)   # Name2LoveName14228
                     out.add(a + love + b + b2 + a2)
                     out.add(b + love + a + b2 + a2)
                     out.add(a + love + b + af2 + bf2)
@@ -232,8 +232,8 @@ def generate(info, mode, max_qty=200000):
         for b in all_n2:
             if not a or not b or a == b: continue
             for love in LOVE:
-                out.add(a + love + b)     # AbhayLoveShivani
-                out.add(b + love + a)     # ShivaniLoveAbhay
+                out.add(a + love + b)     # Name1LoveName2
+                out.add(b + love + a)     # Name2LoveName1
                 out.add(a + '_' + love + '_' + b)
                 out.add(b + '_' + love + '_' + a)
                 # With numbers
