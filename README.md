@@ -24,3 +24,4 @@ Clone the repository:
 ```bash
 git clone https://github.com/codingjunctioncybersec/CJWordlistMaker.git
 cd CJWordlistMaker
+python3 cjwordlistmaker.py
