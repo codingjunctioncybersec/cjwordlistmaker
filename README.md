@@ -25,3 +25,35 @@ Clone the repository:
 git clone https://github.com/codingjunctioncybersec/CJWordlistMaker.git
 cd CJWordlistMaker
 python3 cjwordlistmaker.py
+
+---------------------------------------------
+💻 How It Works
+Select Mode — 1 for Couples, 2 for Single.
+Enter Details — Provide the requested profile information.
+Generate Wordlist — The tool creates customized combinations.
+Use for Authorized Testing — Use the generated wordlist only in environments where you have permission to test.
+
+🔧 Use in Authorized Security Testing
+
+The generated wordlists can be used in authorized password-auditing and security-testing workflows.
+
+Examples include:
+
+Hashcat
+John the Ripper
+Authorized authentication testing
+⚠️ Disclaimer
+
+This tool is developed for authorized penetration testing, security auditing, cybersecurity labs and educational purposes only.
+
+Do not use this tool against systems, accounts or networks without explicit permission.
+
+The author and Coding Junction Cyber Security are not responsible for misuse of this tool.
+
+📱 Connect With Us
+📸 Instagram: @codingjunction.official
+▶️ YouTube: CodingJunctionOfficial
+🌐 GitHub: codingjunctioncybersec
+🌐 Website: Coding Junction
+
+Made with ❤️ by Coding Junction Cyber Security
