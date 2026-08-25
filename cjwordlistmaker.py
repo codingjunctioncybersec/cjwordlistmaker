@@ -197,7 +197,7 @@ def generate(info, mode, max_qty=200000):
                 # ALL COMBOS: name1name2 + digits (both orders)
                 for d1,d2 in [(a2,b2),(b2,a2),(af2,bf2),(bf2,af2),(a4,b4),(b4,a4),(af4,bf4),(bf4,af4),(af2,b2),(b2,af2)]:
                     out.add(a + b + d1 + d2)
-                    out.add(b + a + d1 + d2)   # SHIVANIABHAY4228
+                    out.add(b + a + d1 + d2)   #
                     out.add(a + d1 + b + d2)
                     out.add(b + d2 + a + d1)
                     out.add(d1 + d2 + a + b)
